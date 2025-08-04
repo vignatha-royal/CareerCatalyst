@@ -1,5 +1,6 @@
 import { Download, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import profilePhoto from "@assets/IMG_20250801_154009_958_1754291838335.jpg";
 
 export default function HeroSection() {
   const scrollToProjects = () => {
@@ -51,7 +52,7 @@ export default function HeroSection() {
           </div>
           <div className="lg:w-1/2 flex justify-center">
             <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
+              src={profilePhoto}
               alt="Vignatha Royal - Professional headshot"
               className="w-80 h-80 rounded-full object-cover shadow-2xl border-8 border-white"
             />
